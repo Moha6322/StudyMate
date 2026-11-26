@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StudyMate</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_assignments">Assignments</string>
+    <string name="nav_timetable">Timetable</string>
+    <string name="nav_exams">Exams</string>
+    <string name="nav_calendar">Calendar</string>
+
+    <!-- Dashboard -->
+    <string name="greeting_morning">Good morning, Student!</string>
+    <string name="greeting_afternoon">Good afternoon, Student!</string>
+    <string name="greeting_evening">Good evening, Student!</string>
+    <string name="stat_total">Total</string>
+    <string name="stat_completed">Completed</string>
+    <string name="stat_pending">Pending</string>
+    <string name="quick_actions">Quick actions</string>
+    <string name="add_assignment">Add Assignment</string>
+    <string name="upcoming_deadlines">Upcoming deadlines</string>
+    <string name="no_upcoming_deadlines">No pending assignments. Great job!</string>
+    <string name="no_upcoming_exam">No upcoming examinations</string>
+    <string name="next_exam_format">Next exam: %1$s (%2$s)</string>
+
+    <!-- Screen titles -->
+    <string name="title_assignments">My Assignments</string>
+    <string name="title_exams">Examinations</string>
+    <string name="title_timetable">Weekly Timetable</string>
+    <string name="title_calendar">Academic Calendar</string>
+    <string name="add_assignment_title">Add Assignment</string>
+    <string name="edit_assignment_title">Edit Assignment</string>
+    <string name="add_exam_title">Add Examination</string>
+    <string name="edit_exam_title">Edit Examination</string>
+    <string name="add_class_title">Add Class</string>
+    <string name="edit_class_title">Edit Class</string>
+
+    <!-- Lists / empty states -->
+    <string name="search_hint">Search title, subject or description</string>
+    <string name="no_assignments">No assignments found.\nTap + to add one.</string>
+    <string name="no_exams">No examinations yet.\nTap + to add one.</string>
+    <string name="no_classes">No classes</string>
+    <string name="no_events">No events for this selection</string>
+
+    <!-- Form labels -->
+    <string name="hint_title">Title</string>
+    <string name="hint_description">Description</string>
+    <string name="hint_subject">Subject</string>
+    <string name="hint_due_date">Due date</string>
+    <string name="hint_exam_date">Examination date</string>
+    <string name="hint_notes">Notes</string>
+    <string name="hint_start_time">Start time</string>
+    <string name="hint_end_time">End time</string>
+    <string name="hint_room">Classroom</string>
+    <string name="label_day">Day of the week</string>
+    <string name="label_priority">Priority</string>
+    <string name="priority_low">Low</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_high">High</string>
+
+    <!-- Buttons -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="cd_edit">Edit</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_add">Add</string>
+    <string name="show_all_upcoming">Show all upcoming</string>
+
+    <!-- Calendar -->
+    <string name="events_upcoming">Upcoming academic dates</string>
+    <string name="events_on">Events on %1$s</string>
+    <string name="type_assignment">Assignment</string>
+    <string name="type_exam">Exam</string>
+    <string name="exam_subtitle_default">Examination</string>
+
+    <!-- Formats -->
+    <string name="due_format">%1$s · %2$s</string>
+    <string name="due_completed">Completed (was due %1$s)</string>
+    <string name="room_format">Room: %1$s</string>
+    <string name="time_format">%1$s - %2$s</string>
+    <string name="overdue_by_days">Overdue by %1$d day(s)</string>
+    <string name="due_today">Due today</string>
+    <string name="due_tomorrow">Due tomorrow</string>
+    <string name="days_left">%1$d days left</string>
+    <string name="exam_finished">Finished</string>
+
+    <!-- Validation / messages -->
+    <string name="error_title_required">Please enter a title</string>
+    <string name="error_subject_required">Please enter a subject</string>
+    <string name="error_date_required">Please select a date</string>
+    <string name="error_time_required">Please select a time</string>
+    <string name="error_end_after_start">End time must be after the start time</string>
+    <string name="msg_saved">Saved successfully</string>
+    <string name="msg_updated">Updated successfully</string>
+    <string name="msg_deleted">Deleted</string>
+    <string name="msg_save_failed">Could not save. Please try again.</string>
+    <string name="delete_title">Delete item?</string>
+    <string name="delete_message">Delete %1$s? This cannot be undone.</string>
+    <string name="room_tba">TBA</string>
+
+    <string-array name="filter_options">
+        <item>All assignments</item>
+        <item>Pending only</item>
+        <item>Completed only</item>
+        <item>High priority</item>
+        <item>Medium priority</item>
+        <item>Low priority</item>
+    </string-array>
+</resources>
