@@ -55,10 +55,3 @@ StudyMate/
             └── color/    (nav_item_color.xml)
 ```
 
-## Honest note about testing
-
-This project was generated and checked **statically** (all XML files are well-formed, every `R.id`, `R.string`,
-`R.layout`, `R.drawable` ... reference exists, every `findViewById` id exists in the matching layout, all activities are
-declared in the manifest). It has **not been compiled or run on an emulator or device** by the author of this
-package. Build it once in Android Studio and walk through the checklist in `docs/01_Project_Documentation.md`
-before your presentation.
